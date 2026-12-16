@@ -1,5 +1,11 @@
 papers:
 
+  - title: "Dhīr: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs"
+    authors: "Sashikumaar Ganesan, Paranidharan M, Pinakin Choudhary, Sushmetha Sumathi Rajendran, Palakurthi Raja Karthik, <b>Shrey Tripathi</b>, Ayaan Mohd, Vidit Sharma, Shubhanshu Sharma & Vishal Singh"
+    venue: "Technical report, arXiv:2612.09052 (2026)"
+    paper_pdf: "https://arxiv.org/abs/2612.09052"
+    selected: y
+
   - title: "Automated Application Processing"
     authors: "Eshita Sharma, Keshav Gupta, Lubaina Machinewala, Samaksh Dhingra, <b>Shrey Tripathi</b>, V S Shreyas & Sujit Kumar Chakrabarti"
     venue: "Sadhana <b>47</b>, 244 (Indian Academy of Sciences)"
