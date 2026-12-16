@@ -3,7 +3,7 @@ experiences:
 - place: "ZenteiQ"
   time: "Jun 2024 - now"
   title: "Lead Software Engineer"
-  subtitle: "Foundation model research and engineering <br/> Leading post-training for the Dhīr program; synthetic data, RL and preference pipelines, TPU inference"
+  subtitle: "Foundation model research and engineering <br/> Post-training for the Dhīr program; synthetic data, RL and preference pipelines, TPU inference"
   category: "work"
 
 - place: "AiREX Lab, IISc"

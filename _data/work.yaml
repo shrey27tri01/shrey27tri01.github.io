@@ -1,9 +1,12 @@
 entries:
 
   - title: "Contributions to the Dhīr foundation-model program"
-    date_label: "Preparing for release · October 2026"
-    summary: "I lead post-training work within ZenteiQ’s foundation-model program, connecting supervised fine-tuning, reinforcement learning, evaluation, and release preparation. Our team is preparing its first 2B and 5B model releases."
-    contribution: "Post-training leadership, coordination of data and evaluation work, and contributions to safety and release preparation. I built reinforcement-learning post-training infrastructure for three task families (single-turn instruction following, stateful multi-turn dialogue, and sandboxed code execution) and the preference-data and reward-scoring pipeline that produces SFT and DPO-ready training corpora."
+    date_label: "Released · December 2026"
+    summary: "I work on post-training within ZenteiQ’s foundation-model program, connecting supervised fine-tuning, reinforcement learning, evaluation, and release preparation. Our team has released its first 2B and 5B models under Apache 2.0."
+    contribution: "Post-training work, coordination of data and evaluation work, and contributions to safety and release preparation. I built reinforcement-learning post-training infrastructure for three task families (single-turn instruction following, stateful multi-turn dialogue, and sandboxed code execution) and the preference-data and reward-scoring pipeline that produces SFT and DPO-ready training corpora."
+    link:
+      label: "Technical report"
+      url: "https://arxiv.org/abs/2612.09052"
 
   - title: "Platforms for data generation and post-training"
     date_label: "Ongoing engineering work"
